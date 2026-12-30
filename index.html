@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stephen White | Alternative rock singer-songwriter from Mexico City</title>
-<meta name="claude:search" content="Sitio oficial bilingüe de un cantautor de rock alternativo de la Ciudad de México. Muestra su historia en línea de tiempo, música, oyentes año por año al estilo Wrapped, shows en vivo y kit de prensa descargable. Fondo de cielo nocturno con estrellas, títulos en letra manuscrita y acentos rojos; es como una página de artista o un electronic press kit.">
+<meta name="claude:search" content="Sitio oficial bilingüe de un cantautor de rock alternativo de la Ciudad de México. Muestra su historia en línea de tiempo, música, oyentes año por año al estilo Wrapped, shows en vivo y kit de prensa descargable. Fondo negro con estrellas, títulos en letra manuscrita y acentos rojos y blancos; es como una página de artista o un electronic press kit.">
 <meta name="description" content="Official site of Stephen White, independent alternative rock singer-songwriter from Mexico City, artist of “Star”. Music, story, live shows and press kit. Sitio oficial de Stephen White, cantautor de rock alternativo de la Ciudad de México.">
 <meta name="author" content="Stephen White">
 <meta name="robots" content="index, follow">
@@ -57,7 +57,7 @@
 <style>
 @font-face{font-family:"Rock Salt";src:url(assets/fonts/rock-salt.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Lobster Two";font-weight:700;src:url(assets/fonts/lobster-two-700.woff2) format("woff2");font-display:swap}
-:root{--night:#0d0f1f;--ink:#111;--cream:#f4efe6;--red:#e8455c;--sun:#e7b24c;color-scheme:dark}
+:root{--night:#0a0a0a;--ink:#111;--cream:#ffffff;--red:#e8455c;--sun:#e8455c;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--night);color:var(--cream);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
@@ -72,7 +72,7 @@ html.en .es,html.es .en{display:none}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:10;background:rgba(13,15,31,.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(244,239,230,.1)}
+nav{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.9);backdrop-filter:blur(8px);border-bottom:1px solid rgba(244,239,230,.1)}
 nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
 nav .logo{font-size:17px;text-decoration:none;margin-right:auto;white-space:nowrap}
 nav .logo b{color:var(--red);font-weight:400}
@@ -192,26 +192,11 @@ h2{font-size:clamp(38px,6vw,64px);margin-bottom:18px}
 </div></section>
 
 <style>
-.off{background:var(--cream);color:var(--ink);padding:56px 0}
-.off .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:center}
-.off h2{color:var(--ink);font-size:clamp(34px,5vw,52px);margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips span{padding:10px 16px;border-radius:99px;background:var(--ink);color:var(--cream);font-weight:600;font-size:15px}
-@media(max-width:760px){.off .wrap{grid-template-columns:1fr}}
-</style>
-<section class="off"><div class="wrap">
-  <h2><span class="en">Off stage</span><span class="es">Fuera del escenario</span></h2>
-  <div class="chips">
-    <span>Nintendo · Mario Galaxy</span><span>Five Nights at Freddy's</span><span>Zelda</span><span>Star Wars</span><span><span class="en">Alice in Wonderland</span><span class="es">Alicia en el país de las maravillas</span></span><span><span class="en">Cooking</span><span class="es">Cocinar</span></span><span><span class="en">The gym</span><span class="es">El gym</span></span><span><span class="en">Hiking</span><span class="es">Senderismo</span></span>
-  </div>
-</div></section>
-
-<style>
-#music{background:#151832}
+#music{background:#161616}
 .mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 .frame{border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
 .frame iframe{width:100%;height:100%;border:0;display:block}
-.sp{aspect-ratio:auto;height:352px;background:#151832}
+.sp{aspect-ratio:auto;height:352px;background:#161616}
 .rel{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .rel a{padding:10px 16px;border-radius:99px;border:1.5px solid rgba(244,239,230,.4);text-decoration:none;font-weight:600;font-size:15px}
 .rel a:hover{border-color:var(--sun);color:var(--sun)}
@@ -235,15 +220,15 @@ h2{font-size:clamp(38px,6vw,64px);margin-bottom:18px}
 
 <style>
 #wrapped{background:var(--red);color:#fff}
-#wrapped .kick{color:var(--ink)}
+#wrapped .kick{color:#fff;opacity:.85}
 .wg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:end}
 .yr{display:grid;grid-template-columns:3.2em minmax(0,1fr) 4.2em;align-items:center;gap:12px;margin:12px 0;font-weight:700}
-.yr .b{height:26px;border-radius:4px;background:rgba(255,255,255,.35);width:0;transition:width 1.2s ease}
-.yr.hi .b{background:var(--cream)}
+.yr .b{height:26px;border-radius:4px;width:0;transition:width 1.2s ease}
+.yr.hi .b{background:#fff}.yr .b{background:rgba(0,0,0,.35)}
 .yr span:last-child{text-align:end;font:700 22px "Lobster Two",serif}
 .yr small{grid-column:2/4;margin-top:-8px;font-weight:600;opacity:.85;font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.stats .num{font-size:clamp(48px,7vw,72px);display:block;color:var(--cream)}
+.stats .num{font-size:clamp(48px,7vw,72px);display:block;color:#fff}
 .stats p{margin:2px 0 0;font-weight:600}
 @media(max-width:860px){.wg{grid-template-columns:1fr}}
 </style>
@@ -292,7 +277,7 @@ h2{font-size:clamp(38px,6vw,64px);margin-bottom:18px}
 .dl{display:flex;flex-direction:column;gap:12px}
 .dl a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;border-radius:10px;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700}
 .dl a small{font-weight:400;opacity:.7}
-.bio{background:#fff;border-radius:10px;padding:20px 22px}
+.bio{background:#f2f2f2;border-radius:10px;padding:20px 22px}
 .bio p{margin:0 0 14px}
 #copy{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--ink);background:none;font:700 15px "DM Sans",sans-serif;cursor:pointer;color:var(--ink)}
 @media(max-width:860px){.pg{grid-template-columns:1fr}}
@@ -319,7 +304,7 @@ h2{font-size:clamp(38px,6vw,64px);margin-bottom:18px}
 .join h2 b{color:var(--red);font-weight:400}
 .join .lead{margin:0 auto 28px}
 .join .btns{justify-content:center;position:relative}
-footer{background:#07081a;padding:28px 0;font-size:14px;opacity:.85}
+footer{background:#000;padding:28px 0;font-size:14px;opacity:.85}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 22px;justify-content:space-between}
 footer nav{all:unset;display:flex;flex-wrap:wrap;gap:16px}
 </style>
